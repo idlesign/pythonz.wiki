@@ -35,6 +35,11 @@
 * `django-xross <https://github.com/idlesign/django-xross>`_
 
 
+*Для тестов*
+
+* `pytest <http://pytest.org/>`_ и pytest-django
+
+
 *Оформление*
 
 * `Twitter Bootstrap 3 <http://getbootstrap.com/>`_
