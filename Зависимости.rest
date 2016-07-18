@@ -43,5 +43,5 @@
 *Оформление*
 
 * `Twitter Bootstrap 3 <http://getbootstrap.com/>`_
-* `Foundation Icon Fonts 3 <http://zurb.com/playground/foundation-icon-fonts-3>`_
+* `Font Awesome Icons <http://fontawesome.io/icons/>`_
 * `Google Fonts <http://www.google.com/fonts/>`_
